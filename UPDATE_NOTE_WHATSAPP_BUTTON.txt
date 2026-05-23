@@ -1,0 +1,13 @@
+Updated checkout popup.
+
+Customer process:
+1. Add item to cart.
+2. Click Place Order via WhatsApp.
+3. Fill Customer Name, Phone, Email, Delivery Address and Note.
+4. Click Send Order to WhatsApp.
+5. WhatsApp opens automatically with complete order message.
+
+WhatsApp number:
+0768664483
+Code format:
+94768664483

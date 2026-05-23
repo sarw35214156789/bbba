@@ -1,0 +1,21 @@
+Final WhatsApp Order Flow Added
+
+WhatsApp number:
+0768664483
+
+Code number format:
+94768664483
+
+Customer process:
+- Add item to cart
+- Click Place Order via WhatsApp
+- Fill customer details
+- Click Send Order to WhatsApp
+- WhatsApp opens with full order message
+
+Upload to GitHub root:
+index.html
+admin.html
+assets
+README_GITHUB_READY.txt
+FINAL_WHATSAPP_ORDER_NOTE.txt
